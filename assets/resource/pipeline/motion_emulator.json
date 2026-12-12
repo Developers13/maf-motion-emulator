@@ -41,7 +41,7 @@
         "recognition": "DirectHit",
         "action": "StartApp",
         "package": "net.crigh.xbgysport",
-        "timeout": 30000,
+        "timeout": 60000,
         "next": [
             "SportLogin-已登录主页",
             "SportLogin-已运动中",
@@ -391,9 +391,11 @@
         "recognition": "TemplateMatch",
         "template": "sport/exercise_go_btn.png",
         "threshold": 0.8,
+        "target": [360, 1192],
         "action": "Click",
         "next": ["StartExercise-区域范围", "StartExercise-继续弹窗", "StartExercise-白名单引导", "StartExercise-异常记录弹窗"]
         // 课外锻炼设置页底部 开始课外锻炼 大按钮（720p (180,1155)-(540,1230) 实测裁剪）
+        // target 固定按钮中心：默认在识别框内随机取点，可能落到圆角透明区导致点击无效
         // -> 进入 锻炼方式选择（区域范围）
     },
     "StartExercise-区域范围": {
